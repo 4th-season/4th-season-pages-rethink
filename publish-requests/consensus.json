@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-210",
+  "slug": "consensus",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/consensus/RETHINK-CONSENSUS-H2REAL-PUBLIC15-20261117-001/cover.webp",
+  "marker": "RETHINK_CONSENSUS_H2REAL_PUBLIC15_20261117_001",
+  "job_id": "RETHINK-CONSENSUS-H2REAL-PUBLIC15-20261117-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "8fb29d2ddfb777123cb4ed56ac8482341748773e",
+    "registry_snapshot_sha_for_audit": "f9d47e9c91f1eca3ba399dbfd4bbdf26dcad4b30",
+    "locked": {
+      "article_id": "RT-MIG-210",
+      "canonical_path": "/consensus",
+      "physical_path": "consensus.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/consensus/RETHINK-CONSENSUS-H2REAL-PUBLIC15-20261117-001.html",
+    "html_sha256": "328a03f98b805f6c1677a7fdff1fa5135ce1af05af603172c66404cd55b40b6c",
+    "h1": "합의 — 모두가 동의하면 그것은 옳다고 할 수 있는가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/consensus/RETHINK-CONSENSUS-H2REAL-PUBLIC15-20261117-001/cover.webp",
+        "sha256": "aa71938d7d95d4aa91d12a5c6f25ff9e16d628fbeaef81412242eb943167b6f5",
+        "bytes": 50342
+      },
+      {
+        "path": "assets/rethink/revisions/consensus/RETHINK-CONSENSUS-H2REAL-PUBLIC15-20261117-001/conversation-detail.webp",
+        "sha256": "2c6ae9a3b843bc159e4cfb8ac3a5f86c47d74cd8d4da6f67e0e0ba4f3187869b",
+        "bytes": 41140
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
