@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-204",
+  "slug": "courage",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/courage/RETHINK-COURAGE-H2REAL-PUBLIC15-20261129-001/cover.webp",
+  "marker": "RETHINK_COURAGE_H2REAL_PUBLIC15_20261129_001",
+  "job_id": "RETHINK-COURAGE-H2REAL-PUBLIC15-20261129-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "aacf4ea70bc1aad02c63e17cb6653680a30e5200",
+    "registry_snapshot_sha_for_audit": "0678d24140d688bb9117182f3d437fef149dfca4",
+    "locked": {
+      "article_id": "RT-MIG-204",
+      "canonical_path": "/courage",
+      "physical_path": "courage.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/courage/RETHINK-COURAGE-H2REAL-PUBLIC15-20261129-001.html",
+    "html_sha256": "40c2b8e5b7c8ea6542c98afb9481a2e939be1a06053dd853b1293b03076e4ce9",
+    "h1": "용기 — 두렵지 않은 사람이 아니라 두려워도 해야 할 일을 하는 사람",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/courage/RETHINK-COURAGE-H2REAL-PUBLIC15-20261129-001/cover.webp",
+        "sha256": "082f351d6c0e4ddf86913713b3da7cb91cca6070f8c563c79ba00eef97e6f009",
+        "bytes": 36706
+      },
+      {
+        "path": "assets/rethink/revisions/courage/RETHINK-COURAGE-H2REAL-PUBLIC15-20261129-001/conversation-detail.webp",
+        "sha256": "39bc1cd04fb80ad16bbe92e6e940f81ea277cd9ee41a6b0d39693e19df30bb19",
+        "bytes": 26648
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
