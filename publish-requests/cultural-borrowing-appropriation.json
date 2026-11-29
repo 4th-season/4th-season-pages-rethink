@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RETHINK-HOT12-CULTURAL-BORROWING-APPROPRIATION",
+  "slug": "cultural-borrowing-appropriation",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/cultural-borrowing-appropriation/RETHINK-CULTURAL-BORROWING-H2REAL-PUBLIC15-20261129-001/cover.webp",
+  "marker": "RETHINK_CULTURAL_BORROWING_H2REAL_PUBLIC15_20261129_001",
+  "job_id": "RETHINK-CULTURAL-BORROWING-H2REAL-PUBLIC15-20261129-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "c374d4a4089f9a363c55f0c78ecc44b6f7c6e2f8",
+    "registry_snapshot_sha_for_audit": "0678d24140d688bb9117182f3d437fef149dfca4",
+    "locked": {
+      "article_id": "RETHINK-HOT12-CULTURAL-BORROWING-APPROPRIATION",
+      "canonical_path": "/cultural-borrowing-appropriation",
+      "physical_path": "cultural-borrowing-appropriation.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/cultural-borrowing-appropriation/RETHINK-CULTURAL-BORROWING-H2REAL-PUBLIC15-20261129-001.html",
+    "html_sha256": "082a03fbd291527f819589f10f4c87304ff237c21c1ffea2905ae03940bbe930",
+    "h1": "문화적 차용과 전유 — 문화는 누구의 것이며 언제 ‘빌림’이 침해가 되는가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/cultural-borrowing-appropriation/RETHINK-CULTURAL-BORROWING-H2REAL-PUBLIC15-20261129-001/cover.webp",
+        "sha256": "e2b6df9356a0bd04e0325ca6c165ea6455e900ec43515249ab94d47b11034ec2",
+        "bytes": 103396
+      },
+      {
+        "path": "assets/rethink/revisions/cultural-borrowing-appropriation/RETHINK-CULTURAL-BORROWING-H2REAL-PUBLIC15-20261129-001/dialogue.webp",
+        "sha256": "623a7d187af8f038f96878efb45fd022e9b7c5130f8d748e190d13b53e958e12",
+        "bytes": 79288
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
