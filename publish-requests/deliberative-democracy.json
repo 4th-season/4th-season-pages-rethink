@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-187",
+  "slug": "deliberative-democracy",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/deliberative-democracy/RETHINK-DELIBERATIVE-DEMOCRACY-H2REAL-PUBLIC15-20261129-001/cover.webp",
+  "marker": "RETHINK_DELIBERATIVE_DEMOCRACY_H2REAL_PUBLIC15_20261129_001",
+  "job_id": "RETHINK-DELIBERATIVE-DEMOCRACY-H2REAL-PUBLIC15-20261129-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "a36563272f868424be8635a85f5bfbc5960cfcea",
+    "registry_snapshot_sha_for_audit": "0678d24140d688bb9117182f3d437fef149dfca4",
+    "locked": {
+      "article_id": "RT-MIG-187",
+      "canonical_path": "/deliberative-democracy",
+      "physical_path": "deliberative-democracy.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/deliberative-democracy/RETHINK-DELIBERATIVE-DEMOCRACY-H2REAL-PUBLIC15-20261129-001.html",
+    "html_sha256": "1ef05d96a4b507f3ef93d075c7f9ca1a7d7569c0107ca31afe7c0f6799669231",
+    "h1": "심의민주주의 — 민주주의는 왜 투표만으로 충분하지 않은가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/deliberative-democracy/RETHINK-DELIBERATIVE-DEMOCRACY-H2REAL-PUBLIC15-20261129-001/cover.webp",
+        "sha256": "f2fc519397beac0012c89479b0e05ee1adfb1391a6035bdc442f778c7fc1d264",
+        "bytes": 77910
+      },
+      {
+        "path": "assets/rethink/revisions/deliberative-democracy/RETHINK-DELIBERATIVE-DEMOCRACY-H2REAL-PUBLIC15-20261129-001/discussion.webp",
+        "sha256": "b08bf7778d54ece197d6dd3b2243d89837771b637b518e8c06b8a39c2dd4def8",
+        "bytes": 60034
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
