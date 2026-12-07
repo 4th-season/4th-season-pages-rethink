@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-206",
+  "slug": "deontology",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/deontology/RETHINK-DEONTOLOGY-H2REAL-PUBLIC15-20261208-001/cover.webp",
+  "marker": "RETHINK_DEONTOLOGY_H2REAL_PUBLIC15_20261208_001",
+  "job_id": "RETHINK-DEONTOLOGY-H2REAL-PUBLIC15-20261208-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "a7cbb5c959808aab6cab1dbd77b6478902cfea46",
+    "registry_snapshot_sha_for_audit": "7f751e1ba03d8948f5602e636f2798345f0ac85b",
+    "locked": {
+      "article_id": "RT-MIG-206",
+      "canonical_path": "/deontology",
+      "physical_path": "deontology.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/deontology/RETHINK-DEONTOLOGY-H2REAL-PUBLIC15-20261208-001.html",
+    "html_sha256": "d65483a801a49bc5725e4ce014df08d7d006eacbeea1bd659a6fa3be12779382",
+    "h1": "의무론 — 좋은 결과를 위해서라면 해서는 안 될 일도 해도 되는가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/deontology/RETHINK-DEONTOLOGY-H2REAL-PUBLIC15-20261208-001/cover.webp",
+        "sha256": "3a11484093d392f26fb9ac731c7bf977ac1cd5672c830c2dcf05157988d5edae",
+        "bytes": 76492
+      },
+      {
+        "path": "assets/rethink/revisions/deontology/RETHINK-DEONTOLOGY-H2REAL-PUBLIC15-20261208-001/detail.webp",
+        "sha256": "14a74a584356f7ec5937784481c62e6acdae9fd5950fdd5960d3fd8cfe6da0e7",
+        "bytes": 90272
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
