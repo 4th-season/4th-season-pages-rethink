@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-196",
+  "slug": "discourse-ethics",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/discourse-ethics/RETHINK-DISCOURSE-ETHICS-H2REAL-PUBLIC15-20261208-001/cover.webp",
+  "marker": "RETHINK_DISCOURSE_ETHICS_H2REAL_PUBLIC15_20261208_001",
+  "job_id": "RETHINK-DISCOURSE-ETHICS-H2REAL-PUBLIC15-20261208-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "f8749ef0b59ae3088e9ebf9ee73c2859bb94260d",
+    "registry_snapshot_sha_for_audit": "7f751e1ba03d8948f5602e636f2798345f0ac85b",
+    "locked": {
+      "article_id": "RT-MIG-196",
+      "canonical_path": "/discourse-ethics",
+      "physical_path": "discourse-ethics.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/discourse-ethics/RETHINK-DISCOURSE-ETHICS-H2REAL-PUBLIC15-20261208-001.html",
+    "html_sha256": "3b87a9f6836a9312f18d1978266b7f9bdb1fdd1b337c25ad092bcf51bf390d19",
+    "h1": "담론윤리 — 옳은 규범은 누구의 동의를 받아야 하는가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/discourse-ethics/RETHINK-DISCOURSE-ETHICS-H2REAL-PUBLIC15-20261208-001/cover.webp",
+        "sha256": "2c356e626e9ce6ce226837f7d5cd5b0a49c694634c15a1c4630fd9e75d25ce7a",
+        "bytes": 88316
+      },
+      {
+        "path": "assets/rethink/revisions/discourse-ethics/RETHINK-DISCOURSE-ETHICS-H2REAL-PUBLIC15-20261208-001/discussion.webp",
+        "sha256": "1866f9113a68cc2a60724bfa78740ade394cbdbd23e010ac10a306775cd4f763",
+        "bytes": 104142
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
