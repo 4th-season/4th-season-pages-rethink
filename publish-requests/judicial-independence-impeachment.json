@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RETHINK-IND-001",
+  "slug": "judicial-independence-impeachment",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/judicial-independence-impeachment-cover.webp",
+  "marker": "RETHINK_JUDICIAL_INDEPENDENCE_20261215_001",
+  "job_id": "RETHINK-IND-001-JUDICIAL-20261215-001"
+}
