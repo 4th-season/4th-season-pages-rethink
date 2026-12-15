@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RETHINK-HOT03-DISTRIBUTIVE-JUSTICE",
+  "slug": "distributive-justice-scarce-resources",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/distributive-justice-scarce-resources/RETHINK-DISTRIBUTIVE-JUSTICE-H2REAL-PUBLIC15-20261215-001/cover.webp",
+  "marker": "RETHINK_DISTRIBUTIVE_JUSTICE_H2REAL_PUBLIC15_20261215_001",
+  "job_id": "RETHINK-DISTRIBUTIVE-JUSTICE-H2REAL-PUBLIC15-20261215-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "61a997bc7559a51f6ce98ae6f4fc452708ca8baa",
+    "registry_snapshot_sha_for_audit": "0adbf72e73e98275c7a0f549fd34bc5f053124b1",
+    "locked": {
+      "article_id": "RETHINK-HOT03-DISTRIBUTIVE-JUSTICE",
+      "canonical_path": "/distributive-justice-scarce-resources",
+      "physical_path": "distributive-justice-scarce-resources.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/distributive-justice-scarce-resources/RETHINK-DISTRIBUTIVE-JUSTICE-H2REAL-PUBLIC15-20261215-001.html",
+    "html_sha256": "d374eb11bed89abaf18803e46bc3047e9f9d1cd6a7af62e610ab5f7524f6cd05",
+    "h1": "희소한 자원은 누구에게 먼저 가야 하는가 — 분배정의의 네 기준",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/distributive-justice-scarce-resources/RETHINK-DISTRIBUTIVE-JUSTICE-H2REAL-PUBLIC15-20261215-001/cover.webp",
+        "sha256": "3a11484093d392f26fb9ac731c7bf977ac1cd5672c830c2dcf05157988d5edae",
+        "bytes": 76492
+      },
+      {
+        "path": "assets/rethink/revisions/distributive-justice-scarce-resources/RETHINK-DISTRIBUTIVE-JUSTICE-H2REAL-PUBLIC15-20261215-001/allocation-discussion.webp",
+        "sha256": "f2fc519397beac0012c89479b0e05ee1adfb1391a6035bdc442f778c7fc1d264",
+        "bytes": 77910
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
