@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-209",
+  "slug": "ethics-of-responsibility",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/ethics-of-responsibility/RETHINK-RESPONSIBILITY-H2REAL-PUBLIC15-20261216-001/cover.webp",
+  "marker": "RETHINK_RESPONSIBILITY_H2REAL_PUBLIC15_20261216_001",
+  "job_id": "RETHINK-RESPONSIBILITY-H2REAL-PUBLIC15-20261216-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "cd3a0c7d997fe5935868514ee9130a1ad1e4d494",
+    "registry_snapshot_sha_for_audit": "0a3a478c373772d8a701d0bcf153ea07aba0ceca",
+    "locked": {
+      "article_id": "RT-MIG-209",
+      "canonical_path": "/ethics-of-responsibility",
+      "physical_path": "ethics-of-responsibility.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/ethics-of-responsibility/RETHINK-RESPONSIBILITY-H2REAL-PUBLIC15-20261216-001.html",
+    "html_sha256": "0382a5dd335cce4f86a210421db76792bc7bd55873337b7af0a6afc0c1d1be29",
+    "h1": "책임 윤리 — 이미 일어난 잘못보다 앞으로 생길 피해에 책임질 수 있는가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/ethics-of-responsibility/RETHINK-RESPONSIBILITY-H2REAL-PUBLIC15-20261216-001/cover.webp",
+        "sha256": "082f351d6c0e4ddf86913713b3da7cb91cca6070f8c563c79ba00eef97e6f009",
+        "bytes": 36706
+      },
+      {
+        "path": "assets/rethink/revisions/ethics-of-responsibility/RETHINK-RESPONSIBILITY-H2REAL-PUBLIC15-20261216-001/medical-discussion.webp",
+        "sha256": "3a11484093d392f26fb9ac731c7bf977ac1cd5672c830c2dcf05157988d5edae",
+        "bytes": 76492
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
