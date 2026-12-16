@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RETHINK-IND-002",
+  "slug": "public-reason",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/public-reason-cover.webp",
+  "marker": "RETHINK_IND002_PUBLIC_REASON_20261216_001",
+  "job_id": "RETHINK-IND-002-PUBLIC-REASON-20261216-001"
+}
