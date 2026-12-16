@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-211",
+  "slug": "eudaimonia",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/eudaimonia/RETHINK-EUDAIMONIA-H2REAL-PUBLIC15-20261216-001/cover.webp",
+  "marker": "RETHINK_EUDAIMONIA_H2REAL_PUBLIC15_20261216_001",
+  "job_id": "RETHINK-EUDAIMONIA-H2REAL-PUBLIC15-20261216-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "bcc462c3bcedc9ed043409ccd05f57ae00bcc7a6",
+    "registry_snapshot_sha_for_audit": "0a3a478c373772d8a701d0bcf153ea07aba0ceca",
+    "locked": {
+      "article_id": "RT-MIG-211",
+      "canonical_path": "/eudaimonia",
+      "physical_path": "eudaimonia.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/eudaimonia/RETHINK-EUDAIMONIA-H2REAL-PUBLIC15-20261216-001.html",
+    "html_sha256": "90898bbaef2dac833e46be49b981e8147a5550e722a222896eefa5ac80dd02a1",
+    "h1": "행복론 — 행복은 기분이 아니라 한 생애를 잘 사는 것인가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/eudaimonia/RETHINK-EUDAIMONIA-H2REAL-PUBLIC15-20261216-001/cover.webp",
+        "sha256": "e2b6df9356a0bd04e0325ca6c165ea6455e900ec43515249ab94d47b11034ec2",
+        "bytes": 103396
+      },
+      {
+        "path": "assets/rethink/revisions/eudaimonia/RETHINK-EUDAIMONIA-H2REAL-PUBLIC15-20261216-001/care.webp",
+        "sha256": "3a11484093d392f26fb9ac731c7bf977ac1cd5672c830c2dcf05157988d5edae",
+        "bytes": 76492
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
