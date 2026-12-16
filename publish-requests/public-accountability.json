@@ -1,0 +1,10 @@
+{
+  "schema": "4th-season.public-article-request/v1",
+  "operation": "CONTENT_ADD",
+  "article_id": "RETHINK-IND-003",
+  "slug": "public-accountability",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/public-accountability-cover.webp",
+  "marker": "RETHINK_IND003_PUBLIC_ACCOUNTABILITY_20261216_001",
+  "job_id": "RETHINK-IND-003-PUBLIC-ACCOUNTABILITY-20261216-001"
+}
