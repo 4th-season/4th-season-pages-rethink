@@ -1,0 +1,50 @@
+{
+  "schema": "4th-season.public-article-request/v2",
+  "operation": "CONTENT_UPDATE",
+  "article_id": "RT-MIG-205",
+  "slug": "ethics",
+  "parent_map": "world/rethink/other-good-life",
+  "cover": "assets/rethink/revisions/ethics/RETHINK-ETHICS-H2REAL-PUBLIC15-20261216-001/cover.webp",
+  "marker": "RETHINK_ETHICS_H2REAL_PUBLIC15_20261216_001",
+  "job_id": "RETHINK-ETHICS-H2REAL-PUBLIC15-20261216-001",
+  "source_repo": "4th-season/4th-season-pages-rethink",
+  "release_guard": {
+    "expected_registered": true,
+    "expected_article_blob_sha": "e90465e68d8535a682fe2cba9d4076de8eb13ecd",
+    "registry_snapshot_sha_for_audit": "0a3a478c373772d8a701d0bcf153ea07aba0ceca",
+    "locked": {
+      "article_id": "RT-MIG-205",
+      "canonical_path": "/ethics",
+      "physical_path": "ethics.html",
+      "parent_map": "world/rethink/other-good-life"
+    }
+  },
+  "content": {
+    "html": "revisions/ethics/RETHINK-ETHICS-H2REAL-PUBLIC15-20261216-001.html",
+    "html_sha256": "7570233bbde30bf8031315f21688a5700771411f645de588a877bc2e3f9ca154",
+    "h1": "윤리 — 우리는 무엇을 해야 하는지 어떻게 논증할 수 있는가",
+    "h1_count": 1,
+    "h2_max": 10,
+    "assets": [
+      {
+        "path": "assets/rethink/revisions/ethics/RETHINK-ETHICS-H2REAL-PUBLIC15-20261216-001/cover.webp",
+        "sha256": "2c356e626e9ce6ce226837f7d5cd5b0a49c694634c15a1c4630fd9e75d25ce7a",
+        "bytes": 88316
+      },
+      {
+        "path": "assets/rethink/revisions/ethics/RETHINK-ETHICS-H2REAL-PUBLIC15-20261216-001/medical-discussion.webp",
+        "sha256": "3a11484093d392f26fb9ac731c7bf977ac1cd5672c830c2dcf05157988d5edae",
+        "bytes": 76492
+      }
+    ]
+  },
+  "update_policy": {
+    "registry_count_delta": 0,
+    "hub_count_delta": 0,
+    "new_route_policy": "STAGED_ARTICLE_AND_ASSETS",
+    "retain_old_article_route": true,
+    "restore_previous_release_on_failure": true,
+    "require_direct_http_200": true,
+    "require_public_qa_pass": true
+  }
+}
